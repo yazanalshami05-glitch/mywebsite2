@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>مزحة بسيطة</title>
+
+<style>
+    body {
+        margin: 0;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        overflow: hidden;
+        font-family: "Arial", sans-serif;
+    }
+
+    .warning {
+        color: red;
+        font-size: 40px;
+        font-weight: bold;
+        text-align: center;
+        animation: blink 0.6s infinite;
+    }
+
+    @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0; }
+        100% { opacity: 1; }
+    }
+
+    .icon {
+        font-size: 80px;
+        margin-bottom: 20px;
+        animation: blink 0.6s infinite;
+    }
+</style>
+
+</head>
+<body>
+
+<div id="content" style="text-align:center;">
+    <div class="icon">⚠️</div>
+    <div id="text" class="warning">تم اختراق هاتفك</div>
+</div>
+
+<script>
+    setTimeout(() => {
+        document.getElementById("text").textContent = "مزحة من صديقك… لا تخاف 😄";
+    }, 2000);
+</script>
+
+</body>
+</html>
